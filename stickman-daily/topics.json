@@ -1,0 +1,528 @@
+{
+ "note": "Facts written from well-known published studies; spot-check each fact before its day comes. The script writer may only use numbers that appear in 'fact'.",
+ "topics": [
+  {
+   "id": "anchoring",
+   "name": "Anchoring effect",
+   "title_lines": [
+    "THE ANCHORING",
+    "EFFECT"
+   ],
+   "hook_idea": "The first number you hear quietly drags every guess after it.",
+   "fact": "Tversky and Kahneman (1974): after a rigged wheel landed on 10, people's median guess for the share of African countries in the UN was 25%; after it landed on 65, the median guess was 45%.",
+   "overlap_keywords": [
+    "anchor",
+    "first number",
+    "first price"
+   ]
+  },
+  {
+   "id": "decoy",
+   "name": "Decoy effect",
+   "title_lines": [
+    "THE DECOY",
+    "EFFECT"
+   ],
+   "hook_idea": "A useless option on the menu makes you pick the expensive one.",
+   "fact": "Dan Ariely's Economist test: with a print-only decoy priced the same as print+web, 84% chose print+web; without the decoy, only 32% did.",
+   "overlap_keywords": [
+    "decoy",
+    "middle option",
+    "useless option"
+   ]
+  },
+  {
+   "id": "loss-aversion",
+   "name": "Loss aversion",
+   "title_lines": [
+    "LOSS",
+    "AVERSION"
+   ],
+   "hook_idea": "Losing $10 hurts more than finding $10 feels good.",
+   "fact": "Kahneman and Tversky's research suggests losses feel about twice as strong as gains of the same size.",
+   "overlap_keywords": [
+    "loss",
+    "losing",
+    "lose"
+   ]
+  },
+  {
+   "id": "endowment",
+   "name": "Endowment effect",
+   "title_lines": [
+    "THE ENDOWMENT",
+    "EFFECT"
+   ],
+   "hook_idea": "The moment something is yours, it feels worth more.",
+   "fact": "Kahneman, Knetsch and Thaler (1990): students given a mug asked about $7.12 to sell it, while students without one would pay only about $2.87.",
+   "overlap_keywords": [
+    "endowment",
+    "own",
+    "yours",
+    "mug"
+   ]
+  },
+  {
+   "id": "confirmation",
+   "name": "Confirmation bias",
+   "title_lines": [
+    "CONFIRMATION",
+    "BIAS"
+   ],
+   "hook_idea": "You don't look for the truth. You look for proof you were right.",
+   "fact": "Peter Wason's 2-4-6 task (1960): most people only tested examples that fit their own guess, and only about one in five found the real rule on their first try.",
+   "overlap_keywords": [
+    "confirmation",
+    "proof you were right",
+    "already believe"
+   ]
+  },
+  {
+   "id": "hindsight",
+   "name": "Hindsight bias",
+   "title_lines": [
+    "HINDSIGHT",
+    "BIAS"
+   ],
+   "hook_idea": "After it happens, you're sure you saw it coming.",
+   "fact": "Baruch Fischhoff (1975): people told an outcome rated it as far more predictable than people who were not told, and misremembered their own earlier predictions.",
+   "overlap_keywords": [
+    "hindsight",
+    "knew it all along",
+    "saw it coming"
+   ]
+  },
+  {
+   "id": "curse-of-knowledge",
+   "name": "Curse of knowledge",
+   "title_lines": [
+    "THE CURSE OF",
+    "KNOWLEDGE"
+   ],
+   "hook_idea": "Once you know something, you can't imagine not knowing it.",
+   "fact": "Elizabeth Newton's tapping study (1990): people tapping a famous song expected listeners to name it 50% of the time; listeners got it 2.5% of the time.",
+   "overlap_keywords": [
+    "curse of knowledge",
+    "tapping",
+    "can't explain"
+   ]
+  },
+  {
+   "id": "false-consensus",
+   "name": "False consensus effect",
+   "title_lines": [
+    "FALSE",
+    "CONSENSUS"
+   ],
+   "hook_idea": "You think most people agree with you. They don't.",
+   "fact": "Ross, Greene and House (1977): whether students agreed or refused to walk around campus wearing an 'Eat at Joe's' sign, most guessed that most other students would make the same choice.",
+   "overlap_keywords": [
+    "consensus",
+    "everyone agrees",
+    "agree with you"
+   ]
+  },
+  {
+   "id": "conformity",
+   "name": "Conformity (Asch)",
+   "title_lines": [
+    "THE CONFORMITY",
+    "TRAP"
+   ],
+   "hook_idea": "You'd say a wrong answer just because everyone else did.",
+   "fact": "Solomon Asch's line studies (1951): about 75% of people went along with an obviously wrong group answer at least once.",
+   "overlap_keywords": [
+    "conform",
+    "group",
+    "everyone else",
+    "asch"
+   ]
+  },
+  {
+   "id": "social-proof",
+   "name": "Social proof",
+   "title_lines": [
+    "SOCIAL",
+    "PROOF"
+   ],
+   "hook_idea": "You copy strangers more than you think.",
+   "fact": "Goldstein, Cialdini and Griskevicius (2008): a hotel card saying most guests reuse towels got 44% of guests to reuse them, versus 35% for a plain environmental card.",
+   "overlap_keywords": [
+    "social proof",
+    "towel",
+    "copy",
+    "others do"
+   ]
+  },
+  {
+   "id": "default-effect",
+   "name": "Default effect",
+   "title_lines": [
+    "THE DEFAULT",
+    "EFFECT"
+   ],
+   "hook_idea": "Whatever is already ticked, you'll probably keep.",
+   "fact": "Johnson and Goldstein (2003): organ donor consent was about 12% in opt-in Germany but over 99% in opt-out Austria.",
+   "overlap_keywords": [
+    "default",
+    "already ticked",
+    "opt"
+   ]
+  },
+  {
+   "id": "scarcity",
+   "name": "Scarcity effect",
+   "title_lines": [
+    "THE SCARCITY",
+    "EFFECT"
+   ],
+   "hook_idea": "The last cookie always tastes better.",
+   "fact": "Worchel, Lee and Adewole (1975): the same cookies were rated more desirable from a jar holding 2 than from a jar holding 10.",
+   "overlap_keywords": [
+    "scarcity",
+    "last one",
+    "limited",
+    "cookie"
+   ]
+  },
+  {
+   "id": "reciprocity",
+   "name": "Reciprocity",
+   "title_lines": [
+    "THE RECIPROCITY",
+    "RULE"
+   ],
+   "hook_idea": "One small gift and you feel you owe them.",
+   "fact": "Dennis Regan (1971): people who were given a free Coke by a stranger later bought about twice as many raffle tickets from him.",
+   "overlap_keywords": [
+    "reciprocity",
+    "gift",
+    "owe",
+    "free sample"
+   ]
+  },
+  {
+   "id": "foot-in-the-door",
+   "name": "Foot-in-the-door",
+   "title_lines": [
+    "FOOT IN",
+    "THE DOOR"
+   ],
+   "hook_idea": "Say yes to something tiny, and you'll say yes to something huge.",
+   "fact": "Freedman and Fraser (1966): 76% of homeowners who first agreed to a tiny sign later agreed to a huge lawn sign, versus 17% who were asked straight away.",
+   "overlap_keywords": [
+    "foot in the door",
+    "small yes",
+    "tiny favour"
+   ]
+  },
+  {
+   "id": "door-in-the-face",
+   "name": "Door-in-the-face",
+   "title_lines": [
+    "DOOR IN",
+    "THE FACE"
+   ],
+   "hook_idea": "Ask for too much first, and the real ask sounds easy.",
+   "fact": "Cialdini and colleagues (1975): 50% agreed to chaperone kids to the zoo after first refusing a huge request, versus 17% asked directly.",
+   "overlap_keywords": [
+    "door in the face",
+    "big request first",
+    "reject"
+   ]
+  },
+  {
+   "id": "better-than-average",
+   "name": "Better-than-average effect",
+   "title_lines": [
+    "THE ABOVE-AVERAGE",
+    "EFFECT"
+   ],
+   "hook_idea": "Almost everyone thinks they're an above-average driver.",
+   "fact": "Ola Svenson (1981): 93% of US students in the sample rated themselves as more skilful drivers than the median.",
+   "overlap_keywords": [
+    "above average",
+    "average driver",
+    "better than"
+   ]
+  },
+  {
+   "id": "inattentional-blindness",
+   "name": "Inattentional blindness",
+   "title_lines": [
+    "INATTENTIONAL",
+    "BLINDNESS"
+   ],
+   "hook_idea": "You can miss a gorilla walking right past you.",
+   "fact": "Simons and Chabris (1999): about half of people counting basketball passes failed to notice a person in a gorilla suit walking through the scene.",
+   "overlap_keywords": [
+    "gorilla",
+    "miss",
+    "didn't see",
+    "blind"
+   ]
+  },
+  {
+   "id": "change-blindness",
+   "name": "Change blindness",
+   "title_lines": [
+    "CHANGE",
+    "BLINDNESS"
+   ],
+   "hook_idea": "Someone could swap places mid-conversation and you might not notice.",
+   "fact": "Simons and Levin (1998): when the stranger asking for directions was swapped behind a passing door, about half of people did not notice it was a different person.",
+   "overlap_keywords": [
+    "change blindness",
+    "swap",
+    "didn't notice"
+   ]
+  },
+  {
+   "id": "cocktail-party",
+   "name": "Cocktail party effect",
+   "title_lines": [
+    "THE COCKTAIL",
+    "PARTY EFFECT"
+   ],
+   "hook_idea": "In a noisy room, your name still cuts through.",
+   "fact": "Wood and Cowan (1995): about a third of people noticed their own name in a voice they were told to ignore.",
+   "overlap_keywords": [
+    "cocktail",
+    "your name",
+    "noisy room"
+   ]
+  },
+  {
+   "id": "gamblers-fallacy",
+   "name": "Gambler's fallacy",
+   "title_lines": [
+    "THE GAMBLER'S",
+    "FALLACY"
+   ],
+   "hook_idea": "After five heads, tails is not 'due'.",
+   "fact": "Monte Carlo Casino, 1913: the roulette ball landed on black 26 times in a row, and gamblers lost heavily betting that red was 'due'.",
+   "overlap_keywords": [
+    "gambler",
+    "due",
+    "streak",
+    "coin"
+   ]
+  },
+  {
+   "id": "illusion-of-control",
+   "name": "Illusion of control",
+   "title_lines": [
+    "THE ILLUSION",
+    "OF CONTROL"
+   ],
+   "hook_idea": "Picking your own lottery ticket doesn't make it luckier.",
+   "fact": "Ellen Langer (1975): people who chose their own lottery ticket asked for about $8.67 to sell it, versus about $1.96 for people handed a ticket.",
+   "overlap_keywords": [
+    "control",
+    "lottery",
+    "lucky"
+   ]
+  },
+  {
+   "id": "barnum",
+   "name": "Barnum effect",
+   "title_lines": [
+    "THE BARNUM",
+    "EFFECT"
+   ],
+   "hook_idea": "That horoscope that 'gets you'? It fits everyone.",
+   "fact": "Bertram Forer (1949): students rated the same vague personality description as about 4.3 out of 5 accurate for them personally.",
+   "overlap_keywords": [
+    "horoscope",
+    "barnum",
+    "forer",
+    "personality test"
+   ]
+  },
+  {
+   "id": "authority",
+   "name": "Authority bias",
+   "title_lines": [
+    "AUTHORITY",
+    "BIAS"
+   ],
+   "hook_idea": "A lab coat can make people do things they never would.",
+   "fact": "Stanley Milgram (1963): 65% of participants kept obeying an experimenter all the way to the highest shock level on the dial.",
+   "overlap_keywords": [
+    "authority",
+    "obey",
+    "lab coat",
+    "milgram"
+   ]
+  },
+  {
+   "id": "negativity",
+   "name": "Negativity bias",
+   "title_lines": [
+    "NEGATIVITY",
+    "BIAS"
+   ],
+   "hook_idea": "One bad comment beats ten nice ones.",
+   "fact": "Psychologist John Gottman's research on couples found that stable relationships had about five positive moments for every negative one.",
+   "overlap_keywords": [
+    "negativity",
+    "bad comment",
+    "criticism"
+   ]
+  },
+  {
+   "id": "peak-end",
+   "name": "Peak-end rule",
+   "title_lines": [
+    "THE PEAK-END",
+    "RULE"
+   ],
+   "hook_idea": "You remember the best moment and the ending, not the whole thing.",
+   "fact": "Kahneman and colleagues (1993): most people chose to repeat a longer ice-water trial over a shorter one, because the longer one ended slightly less painfully.",
+   "overlap_keywords": [
+    "peak",
+    "ending",
+    "remember the end"
+   ]
+  },
+  {
+   "id": "contrast",
+   "name": "Contrast effect",
+   "title_lines": [
+    "THE CONTRAST",
+    "EFFECT"
+   ],
+   "hook_idea": "The same water feels hot or cold depending on your other hand.",
+   "fact": "A classic demonstration: put one hand in cold water and one in hot, then both in lukewarm water, and the same water feels warm to one hand and cool to the other.",
+   "overlap_keywords": [
+    "contrast",
+    "compared",
+    "lukewarm"
+   ]
+  },
+  {
+   "id": "doorway",
+   "name": "Doorway effect",
+   "title_lines": [
+    "THE DOORWAY",
+    "EFFECT"
+   ],
+   "hook_idea": "You walk into a room and forget why you came.",
+   "fact": "Radvansky and colleagues (2011): people forgot more after walking through a doorway than after walking the same distance in one room.",
+   "overlap_keywords": [
+    "doorway",
+    "forget why",
+    "walk into a room"
+   ]
+  },
+  {
+   "id": "google-effect",
+   "name": "Google effect",
+   "title_lines": [
+    "THE GOOGLE",
+    "EFFECT"
+   ],
+   "hook_idea": "Your brain stops remembering what it thinks it can search.",
+   "fact": "Sparrow, Liu and Wegner (2011): people remembered facts less well when they believed the facts would be saved for them to look up later.",
+   "overlap_keywords": [
+    "google",
+    "search",
+    "forget",
+    "digital amnesia"
+   ]
+  },
+  {
+   "id": "rhyme-as-reason",
+   "name": "Rhyme-as-reason effect",
+   "title_lines": [
+    "RHYME AS",
+    "REASON"
+   ],
+   "hook_idea": "If it rhymes, your brain thinks it's true.",
+   "fact": "McGlone and Tofighbakhsh (2000): people rated sayings as more accurate when they rhymed than when the same idea was reworded without a rhyme.",
+   "overlap_keywords": [
+    "rhyme",
+    "slogan",
+    "sounds true"
+   ]
+  },
+  {
+   "id": "unit-bias",
+   "name": "Unit bias",
+   "title_lines": [
+    "UNIT",
+    "BIAS"
+   ],
+   "hook_idea": "You eat 'one portion' no matter how big the portion is.",
+   "fact": "Geier, Rozin and Doros (2006): people took more sweets from a bowl when the serving scoop was bigger.",
+   "overlap_keywords": [
+    "portion",
+    "unit",
+    "plate",
+    "serving"
+   ]
+  },
+  {
+   "id": "testing-effect",
+   "name": "Testing effect",
+   "title_lines": [
+    "THE TESTING",
+    "EFFECT"
+   ],
+   "hook_idea": "Re-reading your notes feels like studying. Quizzing yourself actually is.",
+   "fact": "Roediger and Karpicke (2006): students who practised recalling a text remembered more of it a week later than students who re-read it.",
+   "overlap_keywords": [
+    "testing",
+    "study",
+    "re-read",
+    "exam"
+   ]
+  },
+  {
+   "id": "spacing",
+   "name": "Spacing effect",
+   "title_lines": [
+    "THE SPACING",
+    "EFFECT"
+   ],
+   "hook_idea": "Cramming feels fast and fades faster.",
+   "fact": "Since Hermann Ebbinghaus in the 1880s, studies have found that spreading practice over time beats cramming the same practice into one session.",
+   "overlap_keywords": [
+    "spacing",
+    "cramming",
+    "study"
+   ]
+  },
+  {
+   "id": "hyperbolic-discounting",
+   "name": "Present bias",
+   "title_lines": [
+    "PRESENT",
+    "BIAS"
+   ],
+   "hook_idea": "Future you always pays for present you's choices.",
+   "fact": "Studies of time preference find people often choose a smaller reward now over a larger one later, yet pick the larger one when both are far in the future.",
+   "overlap_keywords": [
+    "now",
+    "later",
+    "future you",
+    "present bias"
+   ]
+  },
+  {
+   "id": "illusion-of-transparency",
+   "name": "Illusion of transparency",
+   "title_lines": [
+    "THE ILLUSION OF",
+    "TRANSPARENCY"
+   ],
+   "hook_idea": "You think everyone can see how nervous you are.",
+   "fact": "Savitsky and Gilovich (2003): speakers believed their nervousness was far more visible than audiences actually rated it.",
+   "overlap_keywords": [
+    "nervous",
+    "transparency",
+    "see through"
+   ]
+  }
+ ]
+}

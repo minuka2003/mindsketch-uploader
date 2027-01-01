@@ -1,0 +1,4 @@
+build/
+voices/
+__pycache__/
+samples/*.mp4
