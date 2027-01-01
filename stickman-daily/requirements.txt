@@ -1,0 +1,9 @@
+kokoro-onnx>=0.4.9
+soundfile>=0.12
+numpy>=1.26
+pycairo>=1.26
+requests>=2.31
+google-api-python-client>=2.140.0
+google-auth>=2.32.0
+# only if SCRIPT_MODEL_PROVIDER=claude
+anthropic

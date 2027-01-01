@@ -1,0 +1,22 @@
+{
+ "title": "Why the First Number You Hear Controls Your Guess",
+ "description": "One random number can quietly drag every guess you make after it. Here's the anchoring effect in 45 seconds.",
+ "character": "Maya",
+ "topic_id": "anchoring",
+ "voice": "am_michael", "speed": 1.08,
+ "lines": [
+  {"id": "l01", "text": "You think you're guessing freely.", "scene": "hook", "pose": "shock", "face": "shock", "icon": "question", "gap": 0.15},
+  {"id": "l02", "text": "You're not.", "scene": "hook", "pose": "shock", "face": "worried", "icon": "lock", "label": "ANCHORED", "gap": 0.45},
+  {"id": "l03", "text": "Meet Maya. She's buying her first used car.", "scene": "story", "pose": "walk", "face": "happy", "name_tag": "Maya", "icon": "cart", "gap": 0.25},
+  {"id": "l04", "text": "The seller opens with twenty thousand.", "scene": "two", "face": "shock", "other_face": "happy", "icon": "money", "label": "TWENTY GRAND?!", "gap": 0.25},
+  {"id": "l05", "text": "She haggles hard and gets him down to fifteen.", "scene": "story", "pose": "cheer", "face": "happy", "icon": "trophy", "label": "WIN?", "gap": 0.25},
+  {"id": "l06", "text": "She feels like a genius. The car was worth ten.", "scene": "story", "pose": "stand", "face": "worried", "icon": "cross", "label": "OVERPAID", "gap": 0.45},
+  {"id": "l07", "text": "But look closer.", "scene": "turn", "face": "worried", "icons": ["money", "clock", "cart", "phone"], "gap": 0.45},
+  {"id": "l08", "text": "Psychologists call this the anchoring effect.", "scene": "title", "title_lines": ["THE ANCHORING", "EFFECT"], "face": "shock", "gap": 0.35},
+  {"id": "l09", "text": "In one study, a rigged wheel landed on ten or sixty-five.", "scene": "think", "icon": "question", "label": "RIGGED WHEEL", "gap": 0.2},
+  {"id": "l10", "text": "People who saw ten guessed twenty-five percent. People who saw sixty-five guessed forty-five.", "scene": "stat", "stat": {"a_label": "SAW 10", "a_value": 25, "b_label": "SAW 65", "b_value": 45, "unit": "%"}, "label": "SAME QUESTION", "gap": 0.35},
+  {"id": "l11", "text": "Your brain grabs the first number and only adjusts a little.", "scene": "think", "icon": "brain", "label": "STUCK ON #1", "gap": 0.4},
+  {"id": "l12", "text": "So next time, Maya sets her own number first.", "scene": "payoff", "pose": "present", "icon": "check", "label": "HER NUMBER", "talk": true, "gap": 0.3},
+  {"id": "l13", "text": "Because whoever says a number first... is steering your guess.", "scene": "end", "gap": 0.6}
+ ]
+}

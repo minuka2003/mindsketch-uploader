@@ -1,0 +1,84 @@
+name: Daily MindSketch stickman video
+
+on:
+  schedule:
+    # 02:30 UTC = 8:00 AM Sri Lanka. Gemini's videos land around 4:30-5 PM and 10:30 PM-2 AM Sri Lanka, so this slot is clear.
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Optional topic id from topics.json"
+        required: false
+
+permissions:
+  contents: write   # lets the job save used_topics.json back to the repo
+
+concurrency:
+  group: daily-stickman
+  cancel-in-progress: false
+
+jobs:
+  make-video:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: stickman-daily
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: System packages (ffmpeg, cairo, Inter font)
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg libcairo2-dev pkg-config fonts-inter
+
+      - name: Cache the Kokoro voice model
+        uses: actions/cache@v4
+        with:
+          path: stickman-daily/voices
+          key: kokoro-v1.0
+
+      - name: Download the Kokoro voice model (first run only)
+        run: |
+          mkdir -p voices
+          [ -f voices/kokoro-v1.0.onnx ] || curl -sSL -o voices/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          [ -f voices/voices-v1.0.bin ] || curl -sSL -o voices/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+
+      - name: Python packages
+        run: pip install -r requirements.txt
+
+      - name: Make today's video and put it in the Drive Queue folder
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SCRIPT_MODEL_PROVIDER: ${{ vars.SCRIPT_MODEL_PROVIDER || 'gemini' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+          DRIVE_QUEUE_FOLDER_ID: "1Vbk8tyYVgoYyZDIbXdIllpZU2pducPP7"
+          DRIVE_PUBLISHED_FOLDER_ID: "14r5oeekOKaaaCahDcdNhCHuZpCa4DpmZ"
+          TOPIC: ${{ github.event.inputs.topic }}
+        run: |
+          if [ -n "$TOPIC" ]; then python make_daily.py --topic "$TOPIC"; else python make_daily.py; fi
+
+      - name: Keep a copy of the video for 7 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: stickman-${{ github.run_number }}
+          path: |
+            stickman-daily/build/final.mp4
+            stickman-daily/build/script.json
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Save the used-topics log
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add used_topics.json
+          git diff --cached --quiet || (git commit -m "Daily stickman: log $(date -u +%F)" && git push)
